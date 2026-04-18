@@ -3,3 +3,4 @@
 *.safetensors filter=lfs diff=lfs merge=lfs -text
 *.py filter=lfs diff=lfs merge=lfs -text
 *.txt filter=lfs diff=lfs merge=lfs -text
+hf_cache/** filter=lfs diff=lfs merge=lfs -text
